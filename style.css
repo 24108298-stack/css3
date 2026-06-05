@@ -1,0 +1,57 @@
+/* Bước 3: thẻ body - Chỉnh họ phông chữ và kích thước */
+body {
+    font-family: 'Times New Roman', Times, serif; 
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+}
+
+/* Bước 4: thẻ header - Sửa đổi thuộc tính màu nền */
+header {
+    background-color: #3e2723;
+    padding: 20px;
+}
+
+/* Bước 5: thẻ nav - Sửa đổi thuộc tính màu nền */
+nav {
+    background-color: #5d4037;
+    padding: 10px 0;
+}
+
+/* Bước 6: thẻ main - Sửa đổi màu nền và kích thước phông chữ */
+main {
+    background-color: #fdf5e6; 
+    font-size: 18px;
+    padding: 30px 50px;
+    min-height: 400px;
+}
+
+/* Bước 7: thẻ footer - Sửa đổi thuộc tính màu nền */
+footer {
+    background-color: #3e2723;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Bước 8: thẻ li - Sửa đổi các thuộc tính hiển thị (display) và chiều rộng (width) */
+li {
+    display: inline-block;
+    width: 120px;
+    text-align: center;
+}
+
+/* Bước 9: thẻ h1 - Sửa đổi căn chỉnh văn bản, họ phông chữ và thuộc tính màu sắc */
+h1 {
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    color: #ffd54f;
+    margin: 0;
+}
+
+/* Bước 10: thẻ p - Sửa đổi thuộc tính chiều cao dòng */
+p {
+    line-height: 1.8;
+    color: #212121;
+    text-align: justify;
+}
